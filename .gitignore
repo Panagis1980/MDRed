@@ -1,0 +1,19 @@
+# --- local only (never upload) ---
+# toolchain: test generators, Python checker, Fuse runner (kept on this PC only)
+/tools/
+# your microdrive images and test output (may contain personal files)
+/samples/
+/test-out/
+# Fuse emulator is installed separately, never copied here
+/fuse/
+
+# --- generated ---
+/build/
+/dist/
+bin/
+obj/
+.vs/
+.vscode/
+*.suo
+*.lock.json
+publish/
